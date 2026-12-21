@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ash in Shibuya · Night Routes</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <header><span>渋谷　/　TOKYO</span><a href="https://ash-in-shibuya.vercel.app/">Play Ash in Shibuya ↗</a></header>
+  <h1>Night Routes</h1>
+  <section><label>From Scramble Crossing to <select id="destination" aria-label="Destination"></select></label>
+  <select id="mode" aria-label="Travel mode"><option>Drive</option><option>Walk</option></select></section>
+  <canvas width="1200" height="800" aria-label="Street map with the selected path highlighted"></canvas>
+  <section><b id="stats">Loading streets…</b><button disabled>Start</button></section>
+  <p id="status" role="status">Choose a route and follow it across Shibuya.</p>
+  <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> · Game simulation only</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</html>
