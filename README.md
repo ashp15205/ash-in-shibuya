@@ -14,6 +14,19 @@ It’s 10:30 at night in Tokyo. Walk from Hachikō Square across Scramble Crossi
 
 Watch trains pass Miyashita Park, explore the paths of Yoyogi Park and visit Konno Hachimangu Shrine. At Shibuya Station, ride the JR Yamanote or Tokyo Metro Ginza line. Finish the night above the city at Shibuya Sky.
 
+## Race Mode
+
+![Porsche 911 approaching the finish at Scramble Crossing](public/race/shibuya-finish.jpg)
+
+<p align="center">
+  <a href="public/race/countdown.jpg"><img src="public/race/countdown.jpg" width="49%" alt="Six cars on the starting grid during the countdown"></a>
+  <a href="public/race/launch.jpg"><img src="public/race/launch.jpg" width="49%" alt="Nissan GT-R racing alongside the pack"></a>
+</p>
+<p align="center">
+  <a href="public/race/porsche-911.jpg"><img src="public/race/porsche-911.jpg" width="49%" alt="Red Porsche 911 Carrera S at Scramble Crossing"></a>
+  <a href="public/race/nissan-gt-r.jpg"><img src="public/race/nissan-gt-r.jpg" width="49%" alt="Blue Nissan GT-R R35 outside Tsutaya"></a>
+</p>
+
 ## Controls
 
 | Desktop | Action |
