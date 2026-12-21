@@ -1,36 +1,34 @@
-# Ash in Shibuya
+<h1 align="center">Ash in Shibuya</h1>
 
-**Night Routes** is an interactive street map of Shibuya. Start at Scramble Crossing, choose a destination and compare the routes a pedestrian and a driver take through the same streets.
+<p align="center">Explore Tokyo after dark on foot, by car or by train.</p>
 
-[Play Ash in Shibuya](https://ash-in-shibuya.vercel.app/) · [Street access data](src/streetData.json) · [Road geometry](src/roads.json)
+<p align="center">
+  <a href="https://ash-in-shibuya.vercel.app/"><img src=".github/play.svg" alt="Play Game" height="44"></a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/ashishp05"><img src=".github/coffee.svg" alt="Buy me a coffee" height="44"></a>
+</p>
 
-## Run locally
+[![Ash at Shibuya Scramble Crossing at night](public/og-image.jpg)](https://ash-in-shibuya.vercel.app/)
 
-From the project directory, serve the files with Python 3.
+It’s 10:30 at night in Tokyo. Walk from Hachikō Square across Scramble Crossing, follow the lights of Center Gai to Shibuya 109, or take the GT-R onto the expressway.
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+Watch trains pass Miyashita Park, explore the paths of Yoyogi Park and visit Konno Hachimangu Shrine. At Shibuya Station, ride the JR Yamanote or Tokyo Metro Ginza line. Finish the night above the city at Shibuya Sky.
 
-Open [localhost:8000](http://127.0.0.1:8000). Choose Ebisu, Shinsen, Harajuku, Omote-sando or Shibuya 109. Select **Walk** or **Drive** and press **Start**. The red marker follows the turquoise route to the gold destination at eight times simulated speed.
+## Controls
 
-The demo runs in a modern browser without dependencies, API keys or a build step. Run the tests with Node.js 20 or later.
+| Desktop | Action |
+| --- | --- |
+| WASD · Mouse | Walk or drive · Look around |
+| Shift · Space | Sprint · Jump |
+| E | Interact, enter or exit a car, board a train or switch views |
+| M · Esc | Map · Pause or resume |
 
-```sh
-node --test
-```
+**Mobile** — Play in landscape. Use the left stick to move, swipe on the right to look around and tap the radar for directions. Use the on-screen buttons to interact and drive.
 
-## How it works
+---
 
-- [Street graph](src/streetGraph.js) builds separate walking and driving networks. A* searches shared street vertices and respects directional links.
-- [Motion](src/motion.js) uses cumulative distance and binary search to place the marker along a route.
-- [Drivetrain](src/drivetrain.js) models six forward gears, shift delays and engine speed.
-- [Destinations](src/stops.js) use local metre coordinates measured east and south from Scramble Crossing. Add a stop here and rerun the tests to check both modes.
+Explore the [Night Routes demo](NIGHT_ROUTES.md) to compare walking and driving routes from Scramble Crossing.
 
-The simulation uses adapted street geometry and compressed travel times. Use it for gameplay and experiments only.
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), adapted under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Download the [road geometry](src/roads.json) and [street access data](src/streetData.json).
 
-## Credits
-
-Original code is available under the [MIT License](LICENSE). The project name and branding are outside the code license.
-
-Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The adapted road geometry, access data and geographic coordinates are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+The [MIT License](LICENSE) covers original source code. Artwork, screenshots and branding are excluded.

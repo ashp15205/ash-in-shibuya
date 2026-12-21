@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44">
+  <rect width="164" height="44" rx="8" fill="#d71938"/>
+  <path fill="white" d="M22 13v18l15-9z"/>
+  <text x="48" y="28" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Play Game</text>
+</svg>
